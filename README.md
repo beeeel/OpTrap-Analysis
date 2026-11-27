@@ -1,5 +1,10 @@
 # OpTrap-Analysis
 
+## Installing JavaImageProcessing scripts in micro-manager
+
+The micro-manager data acquisition scripts, written in beanshell, use image processing code written in Java to accelerate the acquisition. To use the scripts, make sure they are compiled in micro-manager/imageJ, not using an external jdk/compiler.
+
+
 ## Folder hierachy:
 
 The cell defomation analysis pipeline is made of modules. Some of these require inputs from previous modules (unwrap_cell needs the cell's location from find_cell or LineMaxima, for example). The modules are within their own folder. These are run by the runners, in their own folder. Some of the modules and runners use functions from helpers, depending on the file format you are loading.
